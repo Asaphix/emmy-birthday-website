@@ -1,0 +1,33 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@400;500;600&family=Montserrat:wght@500;600&family=Playfair+Display:ital,wght@0,500;1,500&display=swap');
+
+:root {
+  --navy: #080d1c;
+  --obsidian: #090a0d;
+  --gold: #d6b779;
+  --ivory: #f5f0e6;
+  --burgundy: #581c2c;
+  --muted-gold: #a88b54;
+  --charcoal: #171a23;
+  --cyan: #9cd2d7;
+  --serif: 'Cormorant Garamond', Georgia, serif;
+  --display: 'Playfair Display', Georgia, serif;
+  --sans: 'Inter', sans-serif;
+  --label: 'Montserrat', sans-serif;
+  font-family: var(--sans);
+  color: var(--ivory);
+  background: var(--navy);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+}
+
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; }
+body { margin: 0; min-width: 320px; overflow-x: hidden; }
+button, input { font: inherit; }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible, [tabindex]:focus-visible {
+  outline: 2px solid var(--cyan);
+  outline-offset: 4px;
+}
+
